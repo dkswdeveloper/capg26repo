@@ -3,4 +3,5 @@ adding line 2
 copilot adding these lines 
 gemini is adding theses lines
 chatgpt was not tested at all.
+updated to check Jenkins will run this file on branch master.
 
